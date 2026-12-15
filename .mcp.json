@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "spm-broll": {
+      "command": "${CLAUDE_PLUGIN_ROOT}/servers/spm-broll-mcp",
+      "env": {"SPM_BROLL_HOME": "${user_config.work_folder}"}
+    }
+  }
+}

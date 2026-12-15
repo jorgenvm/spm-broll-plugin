@@ -1,0 +1,8 @@
+{
+  "name": "spm-tools",
+  "owner": {"name": "Jorgen"},
+  "description": "Private tools for the agency's editors.",
+  "plugins": [
+    {"name": "spm-broll", "source": "./", "description": "B-roll reels for clients: copy, picks, board, build."}
+  ]
+}

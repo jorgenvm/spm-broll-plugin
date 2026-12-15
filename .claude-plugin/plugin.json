@@ -1,0 +1,17 @@
+{
+  "name": "spm-broll",
+  "version": "0.1.0",
+  "description": "B-roll reels for clients from Claude Code: index a client's Drive footage once, pick clips by meaning, place the text clear of faces and Instagram's zones, show a board, build the reel.",
+  "author": {
+    "name": "Jorgen"
+  },
+  "license": "Proprietary",
+  "userConfig": {
+    "work_folder": {
+      "type": "directory",
+      "title": "Work folder",
+      "description": "A local folder for your clients, their footage index, reels and exports, e.g. ~/SPM-Broll. Not inside Google Drive.",
+      "required": true
+    }
+  }
+}
