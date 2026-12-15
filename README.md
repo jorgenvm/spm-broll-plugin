@@ -57,8 +57,15 @@ You need a **Mac with Apple silicon** (M1 or newer), **Claude Code**, and access
        /plugin marketplace add jorgenvm/spm-broll-plugin
        /plugin install spm-broll@spm-tools
 
-   It asks for a **work folder**. Pick a local folder such as `~/SPM-Broll`, **not** inside Google Drive. Your
-   clients, their footage index, reels and exports live there. Then run `/reload-plugins`, or restart Claude Code.
+   Then set your **work folder**: a local folder such as `~/SPM-Broll`, **not** inside Google Drive. Your clients,
+   their footage index, reels and exports live there.
+
+       /plugin configure spm-broll@spm-tools
+
+   Then run `/reload-plugins`, or restart Claude Code.
+
+   (From Terminal instead: `claude plugin marketplace add jorgenvm/spm-broll-plugin`, then
+   `claude plugin install spm-broll@spm-tools --config work_folder=$HOME/SPM-Broll`.)
 
 3. **Finish the setup.** In Claude Code, type:
 
@@ -103,7 +110,8 @@ Your work folder looks like this:
 ## If something doesn't work
 - **The spm-broll tools are missing in Claude Code:** run `/spm-broll:setup`. It finds out why: work folder not
   set, program not allowed to run, or not an Apple silicon Mac.
-- **"the work folder is inside Google Drive":** pick a local folder: `/plugin` › spm-broll › configure.
+- **"no work folder is set" or "the work folder is inside Google Drive":** `/plugin configure spm-broll@spm-tools`
+  and pick a local folder, then `/reload-plugins`.
 - **A client's footage isn't found:** the shortcut to their shared folder is missing in your My Drive, or Google
   Drive for Desktop isn't running.
 - **The first start is slow:** the program unpacks itself once per version (about 10 s). After that it starts in

@@ -13,14 +13,14 @@ Look for the `spm-broll` MCP tools (e.g. `setup_status`). If they are there, cal
 with its answer.
 
 If they are missing, the server didn't start:
-1. Find it: `ls ~/.claude/plugins/cache/*/spm-broll/*/servers/spm-broll-mcp 2>/dev/null || find ~/.claude/plugins -name spm-broll-mcp -type f 2>/dev/null`
+1. Find it: `find ~/.claude/plugins -name spm-broll-mcp -type f 2>/dev/null`
 2. This Mac must have Apple silicon: `uname -m` must say `arm64`. On an Intel Mac, stop: tell the editor the plugin
    only runs on Apple silicon Macs and to tell Jorgen.
 3. Make sure it can run: `chmod +x <path>` and `xattr -d com.apple.quarantine <path> 2>/dev/null`.
 4. Run it by hand to see the error: `echo '{"jsonrpc":"2.0","id":1,"method":"ping"}' | SPM_BROLL_HOME=~/SPM-Broll <path>`
    (the first start unpacks it, about 10 s). A JSON answer means it works.
-5. The work folder must be set: `/plugin` › spm-broll › configure › work folder (a local folder such as
-   `~/SPM-Broll`, never inside Google Drive). Then ask the editor to run `/reload-plugins` (or restart Claude Code)
+5. The work folder must be set: the editor runs `/plugin configure spm-broll@spm-tools` and gives a local folder
+   such as `~/SPM-Broll` (never inside Google Drive). Then ask the editor to run `/reload-plugins` (or restart Claude Code)
    and check again.
 
 ## 2. Homebrew and ffmpeg
