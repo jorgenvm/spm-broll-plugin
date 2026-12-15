@@ -1,6 +1,6 @@
 {
   "name": "spm-broll",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "B-roll reels for clients from Claude Code: index a client's Drive footage once, pick clips by meaning, place the text clear of faces and Instagram's zones, show a board, build the reel.",
   "author": {
     "name": "Jorgen"
